@@ -8,7 +8,7 @@
 * Level of Interaction/Reactivity of Site
 * Stronger Header
 * Visual Interest
-* Colors-->professional?
+* Colors = professional?
 
 ## Who is your audience?
 * Other designers
